@@ -1,0 +1,5 @@
+e5_run.py:
+python e5_run.py --csv "e2_1500.csv" --outdir ".\exp5_out" --pool_n 1500 --pool_mode random --sample_n 750 --sims 1000 --workers 10 --write_chunk 0
+
+e5_plots.py (run after completing e5_run.py):
+python e5_plots.py --indir ".\exp5_out" --outdir ".\exp5_out"
